@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math Helper</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: #0a0a1f;
+      color: #fff;
+      font-family: sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    button {
+      font-size: 5rem;
+      padding: 2rem 5rem;
+      background: linear-gradient(135deg, #ff3366, #ff8800);
+      border: none;
+      color: white;
+      border-radius: 20px;
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(255, 80, 0, 0.5);
+      transition: all 0.3s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 15px 40px rgba(255, 80, 0, 0.7);
+    }
+  </style>
+</head>
+<body>
+
+<button id="launch">Launch Games</button>
+
+<script>
+  document.getElementById('launch').addEventListener('click', function() {
+    console.log('Button clicked');
+    const newWin = window.open('games.html', '_blank');
+    if (!newWin || newWin.closed) {
+      alert('Could not open games page.\n\nCheck if popups are blocked for this site.');
+    }
+  });
+</script>
+
+</body>
+</html>
